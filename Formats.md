@@ -19,3 +19,16 @@ XML format based on GML. Supported by Cytoscape. See [specification](http://cgi7
 ## LEDA (.gw, .leda) ##
 
 See [specification](http://www.algorithmic-solutions.info/leda_guide/graphs/leda_native_graph_fileformat.html).
+
+## Tab-separated edge list (.tab, .txt) ##
+
+Simple plain text format describing a graphs as a list of interactions. First line must contain a header. Each of the following lines contains two node labels separated by a tab character (`\t`). An edge label can optionally be specified as a third argument.
+
+Example:
+
+```
+INTERACTOR_A	INTERACTOR_B	LABEL
+nodeA	nodeB	edgeType1
+nodeA	nodeC   edgeType2
+nodeC	nodeD	edgeType1
+```
